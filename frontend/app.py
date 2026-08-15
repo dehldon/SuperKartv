@@ -22,10 +22,11 @@ with col1:
     Product_Weight = st.number_input("Product Weight", min_value=0.0, value=12.66)
     Product_Sugar_Content = st.selectbox("Product Sugar Content", ["Low Sugar", "Regular", "No Sugar"])
     Product_Allocated_Area = st.number_input("Product Allocated Area", min_value=0.0, value=0.027)
-    Product_MRP = st.number_input("Product MRP", min_value=0.0, value=117.08)
-    Product_Id_char = st.selectbox("Product ID Character", ["FD", "DR", "NC"])
+
 
 with col2:
+    Product_MRP = st.number_input("Product MRP", min_value=0.0, value=117.08)
+    Product_Id_char = st.selectbox("Product ID Character", ["FD", "DR", "NC"])
     Product_Type_Category = st.selectbox("Product Type Category", ["Perishables", "Non Perishables"])
 
 
